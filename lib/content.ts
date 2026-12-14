@@ -1,19 +1,115 @@
 export const profile = {
-  name: "Dishant Rathi", role: "Technical Associate", company: "GSK", location: "Bengaluru, India", joined: "26 August 2024",
-  email: "", // Add your preferred public email.
-  linkedin: "", // Add your LinkedIn profile URL.
-  github: "", // Add your GitHub profile URL.
-  resume: "", // Add PDF to /public and set its path, e.g. /dishant-rathi-resume.pdf.
+  name: "Dishant Rathi",
+  role: "Technical Associate",
+  company: "GSK",
+  location: "Bengaluru, India",
+  joined: "26 August 2024",
+  email: "dishantrathi0627@gmail.com",
+  resume: "/Dishant_Rathi_Resume_Final.pdf",
+  linkedin: "",
+  github: "",
 };
 
 export const projects = [
-  { number: "01", name: "India Tech Pulse", type: "Research · Data product concept", summary: "A clearer view of India’s technology job market, starting with layoff signals and the context behind them.", stage: "Concept in development", challenge: "[ADD THE SPECIFIC PROBLEM OR USER NEED YOU WANT TO SOLVE]", approach: "[ADD SOURCES, INGESTION APPROACH, REVIEW PROCESS AND PRODUCT EXPERIENCE]", architecture: "Python · React · TypeScript · [ADD DATA / AI STACK]", role: "[ADD YOUR ROLE AND WHAT YOU HAVE BUILT]", outcome: "[ADD VALIDATED OUTCOME OR LEAVE AS IN PROGRESS]" },
-  { number: "02", name: "Everyday Ledger", type: "Personal finance · Product concept", summary: "An exploration of how daily transactions across bank accounts and UPI apps could become one consistent, useful record.", stage: "Exploration", challenge: "[ADD THE SPECIFIC TRANSACTION TRACKING PAIN POINT]", approach: "[ADD DATA COLLECTION, NORMALIZATION AND PRIVACY APPROACH]", architecture: "[ADD CONFIRMED TECHNOLOGIES]", role: "[ADD YOUR ROLE AND WHAT YOU HAVE BUILT]", outcome: "[ADD OUTCOME WHEN MEASURED]" },
-  { number: "03", name: "It Happens Only in Bangalore", type: "City culture · Media brand", summary: "A content brand concept for the everyday stories, weather, events and oddities that make Bangalore Bangalore.", stage: "Brand exploration", challenge: "[ADD THE AUDIENCE OR CONTENT GAP]", approach: "[ADD CHANNELS, EDITORIAL FORMAT AND PUBLISHING PLAN]", architecture: "Instagram · [ADD CREATOR / ANALYTICS TOOLS IF USED]", role: "[ADD YOUR ROLE, COLLABORATORS AND COMMERCIAL MODEL]", outcome: "[ADD AUDIENCE OR PARTNERSHIP RESULTS WHEN AVAILABLE]" },
+  {
+    number: "01",
+    name: "MoveInSync Intelligence Layer",
+    category: "Agentic AI · Mobility analytics · 2026",
+    summary: "Designed an agentic AI intelligence layer to detect KPI anomalies, investigate root causes and recommend actions.",
+    details: [
+      "Built around a four-stage reasoning framework: Sense, Understand, Act and Prove.",
+      "Demonstrated decision support for 146 employees across three routes, identifying two vendors responsible for 81% of SLA deterioration.",
+    ],
+    stack: ["Agentic AI", "Root-cause analysis", "Outcome tracking"],
+  },
+  {
+    number: "02",
+    name: "Reusable GenAI Framework",
+    category: "GSK · Enterprise AI",
+    summary: "Contributed to a reusable Python-based GenAI framework adopted as a standard for enterprise development.",
+    details: [
+      "Integrated agentic memory and context management, knowledge graphs, RAG, evaluation and observability.",
+      "Powered more than five production-ready applications and reduced development lead time by approximately 35%.",
+    ],
+    stack: ["Python", "RAG", "Agentic AI", "Observability"],
+  },
+  {
+    number: "03",
+    name: "Azure Self-Audit Dashboard",
+    category: "GSK · Cloud automation",
+    summary: "Built and maintained Python automation for an organization-wide dashboard covering more than 15,000 Azure resources.",
+    details: [
+      "Created 30+ scripts capturing eight or more critical audit signals, including private endpoints and diagnostic settings.",
+      "Improved script performance by 75% through parallel processing.",
+    ],
+    stack: ["Python", "Azure", "Parallel processing"],
+  },
+  {
+    number: "04",
+    name: "Personal Finance",
+    category: "Personal tool · Local-only",
+    summary: "A private budget and spending tracker that keeps financial data on the user's own machine.",
+    details: [
+      "Monthly and category budgets, plus daily, weekly and monthly spend rollups.",
+      "Merchant-based categorization and read-only, allowlisted email import.",
+    ],
+    stack: ["Python", "Streamlit", "SQLite"],
+  },
+  {
+    number: "05",
+    name: "Happiness Index",
+    category: "Personal tool · Local-only",
+    summary: "A wellbeing tracker for noticing patterns in everyday life, without sending personal data to the cloud.",
+    details: [
+      "Daily check-ins and weekly WHO-5 and UCLA-3 reflections across seven domains.",
+      "Correlation-based insights appear after 21 or more days of recorded check-ins.",
+    ],
+    stack: ["Python", "Streamlit", "SQLite"],
+  },
+  {
+    number: "06",
+    name: "Document Ingestion",
+    category: "Educational build · Local-only",
+    summary: "A document ingestion and vector-index validation pipeline built as an educational project.",
+    details: [
+      "Extracts text from PDF, DOCX and UTF-8 TXT files with source metadata.",
+      "Creates deterministic, tokenizer-aware chunks for downstream indexing.",
+    ],
+    stack: ["Python", "LangChain", "ChromaDB"],
+  },
 ];
 
-export const skillGroups = [
-  { label: "Data engineering", items: ["Python", "SQL", "Apache Spark", "Databricks", "ETL / ELT", "Data pipelines", "Streaming"] },
-  { label: "Cloud & platforms", items: ["Azure", "Cloud infrastructure", "Data platforms", "EDAP", "CMC"] },
-  { label: "AI", items: ["AI", "AI engineering"] },
+export const experience = {
+  focus: ["Generative AI", "Agentic AI", "Azure", "Python", "Full-stack engineering"],
+  contributions: [
+    "Contributed to a reusable GenAI framework supporting 5+ production-ready applications and reducing development lead time by approximately 35%.",
+    "Built 30+ Azure automation scripts for a self-audit dashboard spanning 15,000+ resources, improving script performance by 75%.",
+    "Developed a LangChain-based FinOps AI agent to identify idle or costly Azure resources and recommend decommissioning actions.",
+    "Own a private endpoint remediation pipeline addressing security gaps across 6,000+ Azure resources in seven business units and eight nodes across three environments.",
+    "Developed React, JavaScript and TypeScript interfaces integrated with Node.js and Python backend services through REST APIs.",
+  ],
+  bronzeAwards: 3,
+  aheadTogetherAwards: 1,
+};
+
+export const education = {
+  degree: "B.Tech · Electronics & Communication Engineering",
+  school: "Malaviya National Institute of Technology Jaipur",
+  cgpa: "8.17",
+  secondarySchool: "Jawahar Navodaya Vidyalaya",
+  classXII: "93.6%",
+  classX: "93%",
+};
+
+export const campus = {
+  role: "Marketing Secretary & Advisor",
+  sponsorship: "Approximately ₹25 lakh",
+  event: "Red Bull Off The Roof Tour featuring Mithoon",
+};
+
+export const athletics = [
+  { level: "National level", detail: "Athletics · U-14" },
+  { level: "Regional level", detail: "Handball" },
 ];
+
+export const currentFocus = ["Generative AI", "RAG", "LangGraph", "Multi-agent systems", "Azure AI", "Python"];
