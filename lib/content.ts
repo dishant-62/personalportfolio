@@ -6,8 +6,8 @@ export const profile = {
   joined: "26 August 2024",
   email: "dishantrathi0627@gmail.com",
   resume: "/Dishant_Rathi_Resume_Final.pdf",
-  linkedin: "",
-  github: "",
+  linkedin: "https://www.linkedin.com/in/dishantrathi02/",
+  github: "https://github.com/dishant-62",
 };
 
 export const projects = [
